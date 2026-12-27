@@ -12,7 +12,7 @@
     <section class="hero" style="background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%); margin-bottom: var(--sp-16); padding: var(--sp-16) var(--sp-8); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
         <div class="hero-content" style="max-width: 600px;">
             <h1 class="hero-title" style="font-size: 3.5rem; margin-bottom: var(--sp-6);">Aura — a demo store, built to learn.</h1>
-            <p class="hero-text" style="font-size: 1.25rem; margin-bottom: var(--sp-8); line-height: 1.7;">Aura is your premium destination for everything from timeless literature and smart electronics to luxury fashion and home essentials. Quality guaranteed.</p>
+            <p class="hero-text" style="font-size: 1.25rem; margin-bottom: var(--sp-8); line-height: 1.7;">Browse the demo catalogue below. This is a CodeAlpha student project — products and prices are sample data, not a real shop.</p>
             <div style="display: flex; gap: var(--sp-4);">
                 <a href="#categories" class="btn btn-accent" style="font-size: 1.125rem; padding: 1rem 2.5rem;">Shop Categories</a>
                 <a href="?sort=newest" class="btn btn-outline" style="font-size: 1.125rem; padding: 1rem 2.5rem; color: white; border-color: rgba(255,255,255,0.3);">New Arrivals</a>
@@ -24,7 +24,7 @@
     <section id="categories" style="margin-bottom: var(--sp-16);">
         <div style="text-align: center; margin-bottom: var(--sp-12);">
             <h2 class="section-title" style="justify-content: center; font-size: 2.25rem; margin-bottom: var(--sp-2);">Shop by Category</h2>
-            <p style="color: var(--text-muted); font-size: 1.125rem;">Discover our vast selection of premium products across five main departments.</p>
+            <p style="color: var(--text-muted); font-size: 1.125rem;">Five demo categories from the seed catalogue.</p>
         </div>
         
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--sp-6);">
@@ -101,8 +101,8 @@
 
     <section class="section"><div class="container"><div class="section-header"><h2 class="section-title">All demo products</h2><p class="section-subtitle">Sample catalogue with demo prices. Demo shipping: $15, free on orders over $100.</p></div>{% if products %}<div class="grid">{% for product in products %}{% include "store/product/includes/product_card.html" %}{% endfor %}</div>{% else %}<p style="text-align:center;padding:2rem;">No demo products are in the catalogue yet. The seed data has not been loaded into this database.</p>{% endif %}</div></section><!-- FINAL CTA -->
     <section style="background: var(--bg-surface); padding: var(--sp-12); border-radius: var(--radius-lg); text-align: center; border: 1px solid var(--border); box-shadow: var(--shadow-sm); margin-bottom: var(--sp-8);">
-        <h2 style="font-size: 2rem; margin-bottom: var(--sp-4); font-weight: 700;">Ready to elevate your lifestyle?</h2>
-        <p style="color: var(--text-muted); font-size: 1.125rem; margin-bottom: var(--sp-8); max-width: 600px; margin-left: auto; margin-right: auto;">Browse our complete catalog and discover why thousands of customers choose Aura.</p>
+        <h2 style="font-size: 2rem; margin-bottom: var(--sp-4); font-weight: 700;">Try the demo store flow</h2>
+        <p style="color: var(--text-muted); font-size: 1.125rem; margin-bottom: var(--sp-8); max-width: 600px; margin-left: auto; margin-right: auto;">Browse the demo catalogue and try cart and checkout with sample data.</p>
         <a href="?sort=newest" class="btn btn-primary" style="font-size: 1.125rem; padding: 1rem 3rem;">Explore All Products</a>
     </section>
 
