@@ -73,7 +73,7 @@ CATEGORIES = {
 }
 
 def generate_image_for_product(keywords):
-    url = f"https://loremflickr.com/600/600/{keywords}/all"
+    return None  # Original Aura assets only; no external or fake brand images
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     try:
         resp = urllib.request.urlopen(req, timeout=30)
@@ -95,11 +95,11 @@ def process_product(cat_name, p_data):
             'price': p_data['price'],
             'stock': 20,
             'available': True,
-            'featured': True if 'Pro' in p_data['name'] or 'Premium' in p_data['name'] else False
+            'featured': True
         }
     )
     
-    if created or not product.image:
+    if False:  # demo products ship without downloaded images
         image_data = generate_image_for_product(p_data['keywords'])
         if image_data:
             product.image.save(f"{slug}.jpg", ContentFile(image_data), save=True)
@@ -107,14 +107,14 @@ def process_product(cat_name, p_data):
 
 def run():
     print("Clearing old products")
-    Product.objects.all().delete()
-    Category.objects.all().delete()
+    pass  # idempotent seed: do not delete existing data on deploy
+    pass
     
     print("Creating Categories...")
     for cat_name in CATEGORIES.keys():
-        Category.objects.create(name=cat_name, slug=slugify(cat_name))
+        Category.objects.get_or_create(slug=slugify(cat_name), defaults={'name': cat_name})
         
-    print("Creating Products and downloading images sequentially...")
+    print("Creating demo products (no external images)...")
     for cat_name, products in CATEGORIES.items():
         for p_data in products:
             process_product(cat_name, p_data)
