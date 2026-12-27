@@ -47,7 +47,7 @@ def product_list(request, category_slug=None):
         'products': page_obj,
         'featured_products': featured_products,
         'query': query,
-        'sort': sort,
+        'sort': sort, 'is_home': not category and not query and not request.GET.get('sort') and not request.GET.get('page'),
         'page_obj': page_obj
     })
 
