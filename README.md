@@ -3,6 +3,12 @@
 > **CodeAlpha Internship — Task 1: E-Commerce Website**  
 > A full-featured, modern, and responsive e-commerce web application built using Django, Python, HTML5, CSS3, and JavaScript.
 
+## 🌐 Live Demo
+
+Try the live deployment: **https://aura-theta-gray.vercel.app**
+
+> Note: The live site is a demo catalogue built as a CodeAlpha student project. Products and prices shown there are sample/demo data, not a real store.
+
 ---
 
 ## 🌟 Overview
