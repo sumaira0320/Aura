@@ -44,8 +44,11 @@ It provides an end-to-end shopping experience—from exploring curated multi-cat
 
 ## 🛠️ Technology Stack
 
-- **Backend:** Python 3.10+, Django 5.x
-- **Database:** SQLite (development / default)
+- **Backend:** Python 3.10+, Django 4.2 (`requirements.txt`: `Django>=4.2,<5.0`)
+- **Database:** SQLite for local development; PostgreSQL in production via `DATABASE_URL` (`dj-database-url` + `psycopg2-binary`)
+- **Static Files:** WhiteNoise
+- **Media Storage:** Cloudinary (`django-cloudinary-storage`)
+- **Deployment:** Vercel (`vercel.json` + `build_files.sh`)
 - **Frontend:** HTML5, Modern Vanilla CSS (CSS Variables, Flexbox, Grid), JavaScript
 - **Icons & Typography:** SVG Icons, Google Fonts (Inter)
 - **Image Handling:** Pillow
@@ -134,6 +137,8 @@ Aura/
 ├── manage.py
 ├── requirements.txt
 ├── seed.py
+├── build_files.sh           # Vercel static build script
+├── vercel.json              # Vercel deployment configuration
 └── README.md
 ```
 
